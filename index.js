@@ -1,0 +1,1 @@
+console.log("Dental App Backend Started");
